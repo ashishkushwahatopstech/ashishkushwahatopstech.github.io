@@ -1,0 +1,5 @@
+{
+  "name": "Goman's GYM Management System",
+  "description": "An enterprise-level gym management system with admin and member portals, payment tracking, attendance, and ID card generation.",
+  "requestFramePermissions": []
+}
